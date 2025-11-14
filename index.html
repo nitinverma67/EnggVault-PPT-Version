@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EnggVault — Home</title>
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  
+  <link rel="stylesheet" href="style.css">
+
+ 
+  <script defer src="script.js"></script>
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+  
+  <nav class="navbar navbar-expand-lg navbar-light sticky-top nav-elev">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="https://i.postimg.cc/vZ6vv45Y/logo.png" alt="logo" class="logo me-2" />
+        <span class="brand">EnggVault</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="upload.html">Upload Notes</a></li>
+          <li class="nav-item"><a class="nav-link" href="notes.html">Available Notes</a></li>
+          <li class="nav-item ms-3" id="authButtonsContainer"></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  
+  <header class="hero text-center text-lg-start">
+    <div class="container hero-inner">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <h1 class="hero-title">Share. Learn. Succeed.</h1>
+          <p class="lead hero-sub">Upload and access engineering notes across all branches — add ratings, personalize your profile, and collaborate with your peers.</p>
+          <div class="mt-4">
+            <a href="upload.html" class="btn btn-primary btn-lg me-2">Upload Notes</a>
+            <a href="notes.html" class="btn btn-outline-primary btn-lg">Browse Notes</a>
+          </div>
+        </div>
+        <div class="col-lg-5 d-none d-lg-block">
+          <div class="hero-card p-4 shadow-sm">
+            <h4>Top Rated Notes</h4>
+            <ul class="list-unstyled mt-3 mb-0">
+              <li>• Data Structures — AIDS Sem 3</li>
+              <li>• Machine Learning — AIDS Sem 5</li>
+              <li>• Operating System — AIDS Sem 4</li>
+            </ul>
+            <small class="text-muted">Signin to access these Notes!</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  
+  <section class="container py-5">
+    <div class="row g-4 text-center text-md-start">
+      <div class="col-md-4">
+        <div class="card feature-card h-100">
+          <div class="card-body">
+            <h5> 📚 Centralized Study Material</h5>
+            <p>Access a vast collection of engineering notes uploaded by students and toppers across all branches and semesters — no more searching endlessly for reliable PDFs.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card feature-card h-100">
+          <div class="card-body">
+            <h5>🤝 Collaborative Learning</h5>
+            <p>Contribute your own notes to help others while building a shared knowledge hub. Every upload strengthens the community and helps everyone score better..</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card feature-card h-100">
+          <div class="card-body">
+            <h5>⭐ Ratings System</h5>
+            <p>Sign in to create your profile, get recognition for your uploads, and rate high-quality study material — making it easy for others to find trusted resources..</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <!--<footer class="site-footer">
+    <div class="container text-center py-3">
+      <small>&copy; <span id="year"></span> EnggVault — created by Nitin Verma</small>
+    </div>
+  </footer> -->
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

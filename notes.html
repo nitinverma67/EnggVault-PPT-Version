@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Available Notes — EnggVault</title>
+
+  <!-- Bootstrap & Fonts -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- PDF.js for PDF Previews -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+
+  <!-- JS -->
+  <script defer src="script.js"></script>
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-light sticky-top nav-elev">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="https://i.postimg.cc/vZ6vv45Y/logo.png" alt="logo" class="logo me-2" />
+        <span class="brand">EnggVault</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="upload.html">Upload Notes</a></li>
+          <li class="nav-item"><a class="nav-link active" href="notes.html">Available Notes</a></li>
+          <li class="nav-item ms-3" id="authButtonsContainer"></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-5">
+    <h2 class="mb-4 text-center">Available Notes</h2>
+
+    <div class="row gy-3 mb-4">
+      <div class="col-sm-6 col-md-4">
+        <input id="search" class="form-control" placeholder="Search notes by title..." />
+      </div>
+      <div class="col-sm-6 col-md-4">
+        <select id="filterCourse" class="form-select">
+          <option value="">All Courses</option>
+          <option>Computer Science and Engineering (CSE)</option>
+          <option>Electronics and Communication Engineering (ECE)</option>
+          <option>Artificial Intelligence and Machine Learning (AIML)</option>
+          <option>Artificial Intelligence and Data Science (AIDS)</option>
+          <option>Computer Science and Business Systems (CSBS)</option>
+          <option>Cyber Security</option>
+          <option>Mechanical Engineering (ME)</option>
+          <option>Civil Engineering</option>
+        </select>
+      </div>
+      <div class="col-sm-6 col-md-4">
+        <select id="filterSem" class="form-select">
+          <option value="">All Semesters</option>
+          <option>1</option><option>2</option><option>3</option><option>4</option>
+          <option>5</option><option>6</option><option>7</option><option>8</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Notes List -->
+    <div id="notesList" class="row g-4"></div>
+  </main>
+
+  <div class="modal fade" id="signinModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-body p-4">
+          <h5 class="mb-3">Sign in to rate notes</h5>
+          <div id="gSignInDiv" class="mb-3"></div>
+          <div class="text-center mb-2">or</div>
+          <a href="login.html" class="btn btn-outline-secondary w-100 mb-2">Sign in / Sign up (email)</a>
+          <div class="text-muted small">Signed-in users get profile, avatar, and rating privileges.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

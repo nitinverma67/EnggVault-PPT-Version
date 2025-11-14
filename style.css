@@ -1,0 +1,104 @@
+:root{
+  --brand-1: #4f46e5; 
+  --brand-2: #06b6d4; 
+  --muted: #6b7280;
+  --card-bg: #ffffff;
+  --glass: rgba(255,255,255,0.7);
+}
+
+
+*{box-sizing:border-box}
+body{
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin:0;
+  background: linear-gradient(135deg, #f3f4f6 0%, #eef2ff 100%);
+  color:#111827;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+
+.navbar{background:transparent}
+.nav-elev{backdrop-filter: blur(6px); background: linear-gradient(90deg, rgba(255,255,255,0.6), rgba(255,255,255,0.45)); box-shadow: 0 2px 10px rgba(17,24,39,0.04);}
+.logo{width:36px;height:36px}
+.brand{font-weight:700;color:var(--brand-1);font-size:1.15rem}
+
+
+.hero{padding:3.25rem 0}
+.hero-inner{padding:2rem}
+.hero-title{font-weight:700;color:var(--brand-1);font-size:clamp(1.6rem, 3.5vw, 2.4rem)}
+.hero-sub{color:var(--muted); margin-top:0.5rem}
+.hero-card{background:linear-gradient(180deg, #fff, #fbfdff); border-radius:10px}
+
+
+.feature-card{border-radius:12px; background:linear-gradient(180deg,#fff,#fbfdff); transition:transform .18s ease}
+.feature-card:hover{transform:translateY(-6px)}
+
+
+.card{border-radius:12px;border:0}
+.note-item .card{min-height:160px}
+
+
+.rating-stars{display:flex;align-items:center;gap:6px}
+.rating-stars .star{cursor:pointer;font-size:1.05rem;opacity:0.45; transition:opacity .12s, transform .08s}
+.rating-stars .star.active{opacity:1; transform:translateY(-2px)}
+.avg-rating{font-weight:600;color:var(--brand-1)}
+
+
+.avatar-lg{width:72px;height:72px;object-fit:cover;border-radius:999px;border:2px solid rgba(0,0,0,0.06)}
+
+
+.btn-primary{background:linear-gradient(90deg,var(--brand-1),var(--brand-2));border:0}
+.btn-outline-primary{border-color: rgba(79,70,229,0.12)}
+
+
+.site-footer{background:transparent;padding:1.5rem 0;color:var(--muted)}
+
+
+#message, #loginMsg, #profileMsg{min-height:1.5rem}
+
+
+@media (max-width: 768px){
+  .hero{padding:1.5rem 0}
+  .hero-card{display:none}
+  .logo{width:30px;height:30px}
+}
+.pdf-preview {
+  background: #f9fafb;
+  height: 180px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  border-radius: 10px 10px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.pdf-preview canvas {
+  display: block;
+  width: 100%;
+}
+.pdf-loader {
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+.note-card:hover .pdf-pages {
+  animation: scroll-preview 3s linear infinite alternate;
+}
+@keyframes scroll-preview {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-30%); }
+}
+.rating-stars .star {
+  cursor: pointer;
+  font-size: 1.2rem;
+  opacity: 0.4;
+  transition: 0.2s;
+}
+
+.rating-stars .star.active {
+  opacity: 1;
+  color: gold;
+  transform: translateY(-2px);
+}
+
